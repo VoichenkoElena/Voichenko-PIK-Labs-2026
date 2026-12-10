@@ -1,0 +1,142 @@
+name,height_m,floors,city,country,year,name_length
+Burj Khalifa,828.0,2.0,,Dubai,,12
+Merdeka Maybank Tower,678.9,2.0,,Kuala Lumpur,,21
+Shanghai Tower,632.0,2.0,,Shanghai,,14
+Mecca Royal Clock Tower,601.0,1.0,,Mecca,,23
+Ping An Finance Centre,599.1,1.0,,Shenzhen,,22
+Lotte World Tower,554.5,1.0,,Seoul,,17
+One World Trade Center,541.3,1.0,,New York City,,22
+Guangzhou CTF Finance Centre,530.0,1.0,,Guangzhou,,28
+CITIC Tower,527.7,1.0,,Beijing,2018.0,11
+Taipei 101,508.0,1.0,,Taipei,,10
+Shanghai World Financial Center,492.0,1.0,,Shanghai,,31
+International Commerce Centre,484.0,1.0,,Hong Kong,,29
+Wuhan Greenland Center,475.6,1.0,,Wuhan,,22
+Central Park Tower,472.4,1.0,,New York City,,18
+Lakhta Center,462.0,1.0,,Saint Petersburg,,13
+Landmark 81,461.2,1.0,,Ho Chi Minh City,,11
+International Land-Sea Center,458.0,1.0,,Chongqing,,29
+The Exchange 106,453.6,1.0,,Kuala Lumpur,,16
+Changsha IFS T1,452.1,1.0,,Changsha,,15
+Petronas Tower 1,451.9,1.0,,Kuala Lumpur,,16
+Zifeng Tower,450.0,1.0,,Nanjing,,12
+Wuhan Center,443.1,1.0,,Wuhan,2019.0,12
+Willis Tower,442.1,1.0,,Chicago,,12
+KK100,441.8,1.0,,Shenzhen,,5
+Guangzhou International Finance Center,438.6,1.0,,Guangzhou,2010.0,38
+111 West 57th Street,435.3,1.0,,New York City,,20
+Shandong International Financial Center,428.0,1.0,,Jinan,,39
+One Vanderbilt,427.0,1.0,,New York City,,14
+432 Park Avenue,425.7,1.0,,New York City,2015.0,15
+Marina 101,425.0,1.0,,Dubai,,10
+Trump International Hotel and Tower,423.2,1.0,,Chicago,,35
+270 Park Avenue,423.0,1.0,,New York City,2025.0,15
+Minying International Trade Center T2,422.6,1.0,,Dongguan,,37
+Jin Mao Tower,420.5,1.0,,Shanghai,1999.0,13
+Nanjing Financial City Phase II Plot C Tower 1,416.6,1.0,,Nanjing,2025.0,46
+Princess Tower,413.4,1.0,,Dubai,,14
+Al Hamra Tower,412.6,1.0,,Kuwait City,,14
+International Finance Centre,412.0,1.0,,Hong Kong,,28
+Haeundae LCT The Sharp Landmark Tower,411.6,1.0,,Busan,,37
+Ningbo Central Plaza,409.0,1.0,,Ningbo,,20
+Guangxi China Resources Tower,402.7,1.0,,Nanning,2020.0,29
+Guiyang International Financial Center T1,401.0,1.0,,Guiyang,2020.0,41
+Iconic Tower,393.8,1.0,,New Administrative Capital,,12
+China Merchants Bank Global Headquarters Main Tower,393.0,1.0,,Shenzhen,,51
+China Resources Tower,392.5,1.0,,2018,,21
+23 Marina,392.4,1.0,,Dubai,,9
+CITIC Plaza,390.2,1.0,,Guangzhou,,11
+Citymark Centre,388.3,1.0,,Shenzhen,2022.0,15
+Shum Yip Upperhills Tower 1,388.1,1.0,,2020,,27
+30 Hudson Yards,387.1,1.0,,New York City,,15
+Public Investment Fund Tower,385.0,1.0,,Riyadh,,28
+Shun Hing Square,384.0,1.0,,Shenzhen,,16
+Eton Place Dalian Tower 1,383.2,1.0,,Dalian,2016.0,25
+Autograph Tower,382.9,1.0,,Jakarta,,15
+Logan Century Center 1,381.3,1.0,,Nanning,,22
+Burj Mohammed bin Rashid,381.2,1.0,,Abu Dhabi,,24
+Empire State Building,381.0,1.0,,New York City,,21
+Elite Residence,380.5,1.0,,Dubai,,15
+Ciel Dubai Marina,377.0,1.0,,Dubai,2025.0,17
+Riverview Plaza,376.0,1.0,,Wuhan,,15
+Guangdong Business Center,375.5,1.0,,Guangzhou,2025.0,25
+Dabaihui Plaza,375.6,1.0,,Shenzhen,2021.0,14
+Central Plaza,373.9,1.0,,Hong Kong,,13
+Federation Tower (East Tower),373.7,1.0,,Moscow,,29
+Hengfeng Guiyang Center Tower 1,373.5,1.0,,Guiyang,,31
+Dalian International Trade Center,370.2,1.0,,Dalian,2019.0,33
+Shanghai International Trade Center Tower 1,370.0,1.0,,Shanghai,2025.0,43
+Haitian Center Tower 2,368.9,1.0,,Qingdao,,22
+Golden Eagle Tiandi Tower A,368.1,1.0,,Nanjing,2019.0,27
+Bank of China Tower,367.4,1.0,,Hong Kong,,19
+Bank of America Tower,365.8,1.0,,New York City,,21
+St. Regis Chicago,362.9,1.0,,Chicago,,17
+Almas Tower,360.0,1.0,,Dubai,,11
+Huiyun Center,359.2,1.0,,Shenzhen,2023.0,13
+Hanking Center,358.9,1.0,,2018,,14
+Greenland Group Suzhou Center,358.0,1.0,,Suzhou,2025.0,29
+Gevora Hotel,356.3,1.0,,2017,,12
+Galaxy World Tower 1,356.0,1.0,,Shenzhen,,20
+JW Marriott Marquis Dubai Tower 1,355.4,1.0,,2012,,33
+Emirates Office Tower,354.6,1.0,,2000,,21
+Raffles City Chongqing T3N,354.5,1.0,,Chongqing,,26
+OKO – South Tower,354.2,1.0,,Moscow,,17
+CBRT Tower,352.0,1.0,,Istanbul,,10
+SkyTower at Pinnacle One Yonge,351.4,1.0,,Toronto,,30
+Forum 66 Tower 1,350.6,1.0,,Shenyang,,16
+The Pinnacle,350.3,1.0,,Guangzhou,2012.0,12
+Xi'an Glory International Financial Center,350.0,1.0,,Xi'an,2021.0,42
+Merdeka Maybank Tower†,680.1,2.0,Kuala Lumpur,Malaysia,,22
+Lotte World Tower†,555.7,1.0,Seoul,South Korea,,18
+One World Trade Center†,546.2,1.0,New York City,United States,,23
+Tianjin CTF Finance Centre†,530.4,1.0,Tianjin,China,,27
+China Zun,528.0,1.0,Beijing,China,,9
+Willis Tower†,527.0,1.0,Chicago,United States,,13
+Shanghai World Financial Center†,494.3,1.0,Shanghai,China,,32
+Landmark 81†,469.5,1.0,Ho Chi Minh City,Vietnam,,12
+875 North Michigan Avenue†,456.9,1.0,Chicago,United States,,26
+Changsha IFS Tower T1,452.1,1.0,Changsha,China,,21
+Petronas Tower 2,451.9,1.0,Kuala Lumpur,Malaysia,,16
+Suzhou IFS,450.0,1.0,Suzhou,China,,10
+Empire State Building†,443.2,1.0,New York City,United States,,22
+Kingkey 100,441.8,1.0,Shenzhen,China,,11
+Princess Tower†,414.0,1.0,Dubai,United Arab Emirates,,15
+Two International Finance Centre,412.0,1.0,Hong Kong,China,,32
+Guiyang Financial Center Tower 1,401.0,1.0,Guiyang,China,,32
+Ping An Finance Center,115.0,2016.0,Shenzhen,"562.2 m (1,844 ft)",,22
+Tianjin CTF Finance Centre,97.0,2018.0,Tianjin,"439.4 m (1,442 ft)",,26
+Zijin Financial Building,412.2,88.0,Nanjing,China,,24
+Haeundae LCT Landmark Tower,1.0,101.0,Busan,South Korea,,27
+Kuwait City,80.0,2011.0,Kuwait,368 m,,11
+Tuntex Sky Tower,1.0,85.0,Kaohsiung,Taiwan,,16
+Aon Center,1.0,83.0,Chicago,United States,,10
+John Hancock Center,1969.0,,343.5 m,"1,127 ft",,19
+Haeundae LCT the Sharp I,1.0,85.0,Busan,South Korea,,24
+Mercury City Tower,1.0,75.0,Moscow,Russia,,18
+Haeundae LCT the Sharp II,1.0,85.0,Busan,South Korea,,25
+Beijing,74.0,2008.0,China,333 m,,7
+Seoul,69.0,2020.0,South Korea,333 m,,5
+Ryugyong Hotel,1.0,105.0,Pyongyang,North Korea,,14
+The Index,1.0,80.0,Dubai,UAE,,9
+Azabudai Hills Mori JP Tower,1.0,64.0,Tokyo,Japan,,28
+Four Seasons Place KLCC,1.0,74.0,Kuala Lumpur,Malaysia,,23
+Nina Tower,80.0,2006.0,Hong Kong,318.8 m,,10
+Rose Tower,1.0,72.0,Dubai,UAE,,10
+Hong Kong,72.0,1990.0,China,315 m,,9
+Bank of America Plaza,1.0,55.0,Atlanta,United States,,21
+U.S. Bank Tower,1.0,73.0,Los Angeles,United States,,15
+Menara Telekom,1.0,55.0,Kuala Lumpur,Malaysia,,14
+London,72.0,2012.0,United Kingdom,310 m,,6
+One57,1.0,73.0,New York City,United States,,5
+The Address Downtown Burj Khalifa,1.0,78.0,Dubai,UAE,,33
+JPMorgan Chase Tower,1.0,75.0,Houston,United States,,20
+Northeast Asia Trade Tower,1.0,68.0,Incheon,South Korea,,26
+Baiyoke Tower II,997.0,85.0,Bangkok,Thailand,,16
+Wells Fargo Plaza,992.0,71.0,Houston,United States,,17
+Kingdom Centre,991.0,41.0,Riyadh,Saudi Arabia,,14
+Moscow Tower,989.0,76.0,Moscow,Russia,,12
+Haeundae Doosan We've the Zenith 101,984.0,80.0,Busan,South Korea,,36
+Osaka,60.0,2014.0,Japan,300 m,,5
+Q1 Tower,323.0,,Gold Coast,Australia,,8
+Gran Torre Costanera,300.0,,Santiago,Chile,,20
+Vostok Station,17.5,,-,Russia,,14
